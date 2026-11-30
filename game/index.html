@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwild — Survive the Long Nights</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Emberwild: a survival game. Move with WASD, gather and fight with E, eat with F, build with 1, 2 and 3."></canvas>
+
+<div id="hud">
+  <div id="vitals" class="panel">
+    <div class="vital-row">
+      <span id="hp-icon" class="vital-icon"></span>
+      <div class="bar"><div id="hp-fill" class="fill hp"></div></div>
+      <span id="hp-num" class="vital-num">100</span>
+    </div>
+    <div class="vital-row">
+      <span id="food-icon" class="vital-icon"></span>
+      <div class="bar"><div id="food-fill" class="fill food"></div></div>
+      <span id="food-num" class="vital-num">100</span>
+    </div>
+    <div id="axe-badge" class="hidden">Stone Axe equipped</div>
+  </div>
+
+  <div id="day-chip" class="panel">
+    <span id="day-label">Day 1</span>
+    <span class="dot">·</span>
+    <span id="phase-label">Daytime</span>
+    <span id="clock-label">09:00</span>
+    <span class="dot">·</span>
+    <span id="score-label">Score 0</span>
+  </div>
+
+  <div id="banner"></div>
+  <div id="toasts"></div>
+
+  <div id="prompt" class="hidden"></div>
+
+  <div id="bottom-bar">
+    <div id="inv-slots" class="panel"></div>
+    <div id="build-menu"></div>
+  </div>
+
+  <div id="controls-hint" class="panel">
+    WASD move · E gather / fight / cook · F eat · 1 fire · 2 wall · 3 axe
+  </div>
+</div>
+
+<div id="title-screen" class="overlay">
+  <div class="card">
+    <h1>EMBERWILD</h1>
+    <p class="tagline">The valley is kind by day. The wolves keep the night.</p>
+    <p class="story">Chop, mine and gather while the sun is up. Raise a campfire and walls
+    before dusk — wolf packs hunt in the dark, but no wolf will cross living firelight.
+    Hunt rabbits, cook their meat over your fire, and see how many dawns you can greet.</p>
+    <div class="controls-grid">
+      <span><b>WASD / arrows</b> move</span>
+      <span><b>E / click</b> gather · fight · cook</span>
+      <span><b>F</b> eat your best food</span>
+      <span><b>1</b> campfire (5 wood)</span>
+      <span><b>2</b> log wall (2 wood)</span>
+      <span><b>3</b> craft stone axe (2 wood, 3 stone)</span>
+    </div>
+    <button id="start-btn" type="button">Enter the valley</button>
+    <p class="fineprint">A complete game in static files — no network needed. Sound on, if you like.</p>
+  </div>
+</div>
+
+<div id="death-screen" class="overlay hidden">
+  <div class="card">
+    <h1 class="death-title">The wilds keep you</h1>
+    <p class="tagline">Every survivor's fire goes out eventually.</p>
+    <div id="death-stats"></div>
+    <button id="restart-btn" type="button">Try another life (R)</button>
+  </div>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -15,4 +15,4 @@ node serve.ts
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=aixuexidexiaobi&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=fj3nf9x3&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
